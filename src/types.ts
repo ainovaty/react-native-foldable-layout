@@ -45,7 +45,10 @@ export interface WindowLayoutSnapshot {
   readonly occlusions: readonly Rect[];
   /** Hinge posture, or `null` when unavailable. */
   readonly hinge: HingeState | null;
-  /** Hinge angle in degrees (0 closed, 180 flat), or `null` when unavailable. */
+  /**
+   * Hinge angle in degrees (0 closed, 180 flat), or `null` when unavailable.
+   * Some Android devices report only coarse steps such as 0, 90 and 180.
+   */
   readonly hingeAngle: number | null;
   /** Edge for vertical system bars, or `null` when unavailable. */
   readonly verticalBarEdge: VerticalBarEdge | null;

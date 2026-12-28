@@ -12,15 +12,15 @@ Version 0.1.0 is unreleased.
 | React Native | 0.82 or later    |
 | Architecture | New Architecture |
 
-| Platform                                   | React Native | Verification                                                                                                                     |
-| ------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| iOS 27.1, iPhone Duo simulator (CocoaPods) | 0.89         | Ran closed, half open and open, after reloads and after returning from the background. An earlier 0.1.0 build also ran rotated.  |
-| iOS 27.1, iPhone Duo simulator (SwiftPM)   | 0.89         | Ran half open and after reloads.                                                                                                 |
-| iOS (SDK guards forced off)                | 0.89         | Compiles without the iOS 26 and 27.1 APIs.                                                                                       |
-| iOS and Android                            | 0.82         | Earlier 0.1.0 build compiled on both. iOS used prebuilt binaries (Xcode 27 cannot compile RN 0.82's fmt).                        |
-| Physical iPhone Duo                        | —            | Untested.                                                                                                                        |
-| Android                                    | 0.89         | Built. No device run.                                                                                                            |
-| Expo SDK 58 (prebuild)                     | 0.88         | Ran closed, half open and open on the iPhone Duo simulator, and after app restarts. The Android library compiled. No device run. |
+| Platform                                   | React Native | Verification                                                                                                                                         |
+| ------------------------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| iOS 27.1, iPhone Duo simulator (CocoaPods) | 0.89         | Ran closed, half open and open, after reloads and after returning from the background. An earlier 0.1.0 build also ran rotated.                      |
+| iOS 27.1, iPhone Duo simulator (SwiftPM)   | 0.89         | Ran half open and after reloads.                                                                                                                     |
+| iOS (SDK guards forced off)                | 0.89         | Compiles without the iOS 26 and 27.1 APIs.                                                                                                           |
+| iOS and Android                            | 0.82         | Earlier 0.1.0 build compiled on both. iOS used prebuilt binaries (Xcode 27 cannot compile RN 0.82's fmt).                                            |
+| Physical iPhone Duo                        | —            | Untested.                                                                                                                                            |
+| Android 17, Galaxy Z Fold 8                | 0.89         | A release build ran closed, open and rotated by hand, after a cold start and after returning from the background. Half open was emulated with `adb`. |
+| Expo SDK 58 (prebuild)                     | 0.88         | Ran closed, half open and open on the iPhone Duo simulator, and after app restarts. The Android library compiled. No device run.                     |
 
 ## Install
 
@@ -237,6 +237,7 @@ See [Native APIs](docs/native-apis.md) for platform calls and SDK guards.
 - On iPhone Duo, iOS can report the camera and status bar as separate, overlapping occlusions. The simulator reports them too.
 - Right after start on iPhone Duo, `hinge` and `hingeAngle` can be `null` until the system reports them. A flat-open device reports its zero-width fold once the hinge status arrives (measured 3–9 ms after the first snapshot). A half-open device reports its fold in the first snapshot.
 - Posture changes can produce intermediate snapshots. Values can be stale while the app is in the background.
+- On Android, the posture comes from WindowManager and the angle from the hinge sensor, so they can disagree. Their detail depends on the device. A Galaxy Z Fold 8 reported only 0, 90 and 180 degrees, and it stayed `flat` and `fullyOpen` while held at about 104 degrees. Base layout on `folds`, not on `hingeAngle`.
 - The native modules use a 3-degree threshold for angle updates while the hinge moves. They can report smaller changes after a 150 ms pause. On iOS, a hinge status change can also report a smaller change. iOS may stop sending updates slightly before the hinge reaches its final angle, leaving the last value a degree or two off (measured 109.2° for 110° and 128.1° for 130°).
 - The native module tracks one window. On iOS it prefers the foreground scene. On Android it uses the current activity.
 - Fold and occlusion rectangles use window coordinates. Convert them before drawing in a nested view.
