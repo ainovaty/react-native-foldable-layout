@@ -40,7 +40,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - run: npm ci
-      - run: sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;28.2.13676358"
+      - run: $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;28.2.13676358"
       - run: ./gradlew :app:assembleDebug -PreactNativeArchitectures=x86_64
         working-directory: example/android
 
