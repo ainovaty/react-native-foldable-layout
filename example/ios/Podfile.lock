@@ -1992,7 +1992,7 @@ PODS:
     - React-perflogger (= 0.89.1)
     - ReactNativeDependencies
   - ReactNativeDependencies (0.89.1)
-  - RNWindowLayout (0.1.0):
+  - RNWindowLayout (0.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2373,7 +2373,7 @@ SPEC CHECKSUMS:
   ReactCodegen: 3195167b342ece4e9fb59faba3d5d0075e3b3474
   ReactCommon: 08a74d480097e3f7e21006b77f4c6d37b1f73e57
   ReactNativeDependencies: 890532ff89b1599792ad71429ec6a2b4f47a5907
-  RNWindowLayout: 3c7b19a4b4bad31dddec1e2bb1028cb7aa80feb8
+  RNWindowLayout: 464df27b8730e3c323c00e266aec6d4bfffce6af
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 

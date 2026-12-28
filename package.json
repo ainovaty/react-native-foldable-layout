@@ -1,6 +1,6 @@
 {
   "name": "react-native-foldable-layout",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Window layout, folds and hinge posture for iPhone Duo and Android foldables in React Native.",
   "keywords": [
     "android",

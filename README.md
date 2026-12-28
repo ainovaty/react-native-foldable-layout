@@ -4,8 +4,6 @@ Read the window size, folds, hinge posture and areas covered by the system in Re
 
 ## Requirements and compatibility
 
-Version 0.1.0 is unreleased.
-
 | Requirement  | Version          |
 | ------------ | ---------------- |
 | React        | 19 or later      |
@@ -14,10 +12,10 @@ Version 0.1.0 is unreleased.
 
 | Platform                                   | React Native | Verification                                                                                                                                         |
 | ------------------------------------------ | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| iOS 27.1, iPhone Duo simulator (CocoaPods) | 0.89         | Ran closed, half open and open, after reloads and after returning from the background. An earlier 0.1.0 build also ran rotated.                      |
+| iOS 27.1, iPhone Duo simulator (CocoaPods) | 0.89         | Ran closed, half open and open, after reloads and after returning from the background. An earlier development build also ran rotated.                |
 | iOS 27.1, iPhone Duo simulator (SwiftPM)   | 0.89         | Ran half open and after reloads.                                                                                                                     |
 | iOS (SDK guards forced off)                | 0.89         | Compiles without the iOS 26 and 27.1 APIs.                                                                                                           |
-| iOS and Android                            | 0.82         | Earlier 0.1.0 build compiled on both. iOS used prebuilt binaries (Xcode 27 cannot compile RN 0.82's fmt).                                            |
+| iOS and Android                            | 0.82         | An earlier development build compiled on both. iOS used prebuilt binaries (Xcode 27 cannot compile RN 0.82's fmt).                                   |
 | Physical iPhone Duo                        | —            | Untested.                                                                                                                                            |
 | Android 17, Galaxy Z Fold 8                | 0.89         | A release build ran closed, open and rotated by hand, after a cold start and after returning from the background. Half open was emulated with `adb`. |
 | Expo SDK 58 (prebuild)                     | 0.88         | Ran closed, half open and open on the iPhone Duo simulator, and after app restarts. The Android library compiled. No device run.                     |

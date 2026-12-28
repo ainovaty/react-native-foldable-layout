@@ -2,6 +2,12 @@
 
 This file follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.1] - 2026-12-28
+
+### Changed
+
+- The README lists the Galaxy Z Fold 8 run and explains that posture and hinge angle detail depends on the Android device. The library code is unchanged.
+
 ## [0.1.0] - 2026-12-28
 
 ### Added
