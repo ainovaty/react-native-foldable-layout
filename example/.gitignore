@@ -1,0 +1,14 @@
+build/
+DerivedData/
+Pods/
+*.xcworkspace/
+xcuserdata/
+.xcode.env.local
+.gradle/
+.kotlin/
+.cxx/
+.idea/
+local.properties
+*.iml
+*.jsbundle
+.metro-health-check*

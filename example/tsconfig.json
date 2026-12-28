@@ -1,0 +1,13 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"],
+  "compilerOptions": {
+    "types": ["react"],
+    "paths": {
+      "react-native-foldable-layout": ["../src/index.ts"],
+      "react": ["./node_modules/@types/react"],
+      "react-native": ["./node_modules/react-native/types_generated/index.d.ts"]
+    }
+  }
+}

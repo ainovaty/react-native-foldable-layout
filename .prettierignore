@@ -1,0 +1,8 @@
+.review/
+lib/
+coverage/
+**/package-lock.json
+.metro-health-check*
+example/android/
+example/ios/
+example/vendor/

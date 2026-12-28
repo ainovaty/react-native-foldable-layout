@@ -1,0 +1,9 @@
+node_modules/
+/lib/
+/android/build/
+.review/
+coverage/
+.DS_Store
+*.tgz
+*.log
+.metro-health-check*

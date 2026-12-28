@@ -1,0 +1,42 @@
+name: Bug report
+description: Report incorrect window layout data or a package problem.
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device or simulator model
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+    validations:
+      required: true
+  - type: input
+    id: react-native
+    attributes:
+      label: React Native version
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: react-native-foldable-layout version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include what you expected and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: snapshot
+    attributes:
+      label: Snapshot JSON
+      description: Paste getWindowLayout() output. Enter null if you cannot read it.
+      render: json
+    validations:
+      required: true

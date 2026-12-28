@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "types": ["node", "react"],
+    "paths": {
+      "react-native-foldable-layout": ["./src/index.ts"]
+    }
+  },
+  "include": ["src", "scripts/**/*.mjs", "example/App.tsx", "vitest.config.ts"],
+  "exclude": []
+}

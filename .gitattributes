@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat -text !eol
+*.pbxproj text
+
+package-lock.json linguist-generated=true
+Podfile.lock linguist-generated=true
+Package.resolved linguist-generated=true
